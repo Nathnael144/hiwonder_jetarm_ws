@@ -1,0 +1,2 @@
+bool complete
+EulerAngles grasp_posture
